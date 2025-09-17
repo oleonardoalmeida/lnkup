@@ -6,7 +6,7 @@ const CardDeal = () => (
   <section className={layout.section}>
     <div className={layout.sectionInfo}>
       <h2 className={styles.heading2}>
-        Transformação prática <br className="sm:block hidden" /> em 3 passos.
+        Transformação prática <br className="sm:block hidden" /> em 4 passos.
       </h2>
       <p className={`${styles.paragraph} max-w-[470px] mt-5`}>
         Da avaliação até a entrega em produção: POC rápidas que geram valor mensurável em semanas.
