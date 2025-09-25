@@ -29,18 +29,22 @@ const Hero = () => {
           </div>
         </div>
 
-        <h1 className="font-poppins font-semibold ss:text-[68px] text-[52px] ss:leading-[100.8px] leading-[75px] w-full text-turquoise">
+        <h2 className="font-poppins font-semibold ss:text-[68px] text-[52px] ss:leading-[100.8px] leading-[75px] w-full text-turquoise">
           para o seu negócio
-        </h1>
+        </h2>
         <p className={`${styles.paragraph} max-w-[470px] mt-5`}>Cada empresa é única.</p>
         <p className={`${styles.paragraph} max-w-[580px] mt-5`}>
-          Nós criamos softwares e automações personalizadas integradas com IA para acelerar sua operação e reduzir
-          custos.
+          Nós criamos <strong>softwares personalizados</strong> e <strong>automações inteligentes</strong> integradas
+          com <strong>IA</strong> para acelerar sua operação e reduzir custos.
         </p>
       </div>
 
       <div className={`flex-1 flex ${styles.flexCenter} md:my-0 my-10 relative`}>
-        <img src={robot} alt="billing" className="w-[100%] h-[100%] relative z-[5]" />
+        <img
+          src={robot || "/placeholder.svg"}
+          alt="Robô representando automação e inteligência artificial da LNKUP"
+          className="w-[100%] h-[100%] relative z-[5]"
+        />
 
         {/* Robozinho do Spline */}
         <div
